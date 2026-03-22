@@ -1,0 +1,14 @@
+{
+  "Name": "ContactFlowEvent",
+  "Details": {
+    "ContactData": {
+      "Attributes": {},
+      "Channel": "VOICE",
+      "CustomerEndpoint": { "Address": "+441234567890", "Type": "TELEPHONE_NUMBER" }
+    },
+    "Parameters": {
+      "filename": "complaint.pdf",
+      "caseId": "FCA-CASE-001"
+    }
+  }
+}

@@ -4,19 +4,19 @@ overview: Build a deployable, Python-based serverless document pipeline (S3 → 
 todos:
   - id: scaffold-repo
     content: "Create monorepo layout: SAM template (S3/KMS/DDB/SNS/SQS/API GW/Lambdas), Python packaging, shared core lib, pytest + moto baseline."
-    status: pending
+    status: completed
   - id: pipeline-workers
     content: Implement S3→SQS→StartTextract, SNS completion→extract text→Comprehend Detect PII→write DynamoDB + results S3 object; DLQs and idempotency keys.
-    status: pending
+    status: completed
   - id: api-ui
     content: "HTTP API: presigned upload + job GET; minimal Vite/React UI with upload + polling + results/audit view."
-    status: pending
+    status: completed
   - id: lex-connect-touch
     content: Add Lex V2 fulfillment Lambda reusing core enqueue path; document Connect-invokable contract + fixture test.
-    status: pending
+    status: completed
   - id: cicd-docs
     content: GitHub Actions (OIDC) deploy to dev; docs/architecture.md + ADRs + JD skill mapping page; README demo script.
-    status: pending
+    status: completed
 isProject: false
 ---
 

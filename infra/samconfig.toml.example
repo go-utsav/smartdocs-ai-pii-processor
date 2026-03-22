@@ -1,0 +1,15 @@
+# Copy to repo root as samconfig.toml (gitignored) after first guided deploy.
+version = 0.1
+
+[default]
+[default.global.parameters]
+stack_name = "fca-docs-processor-dev"
+region = "eu-west-2"
+
+[default.build.parameters]
+template = "infra/template.yaml"
+
+[default.deploy.parameters]
+capabilities = "CAPABILITY_IAM"
+resolve_s3 = true
+parameter_overrides = "ApiKey=\"\""
